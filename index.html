@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>For My Princess ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#120010,#24001f,#3d002f);
+    overflow:hidden;
+    color:white;
+    height:100vh;
+}
+
+.screen{
+    width:100%;
+    height:100vh;
+    position:absolute;
+    top:0;
+    left:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    padding:20px;
+    transition:1s;
+}
+
+.hidden{
+    opacity:0;
+    pointer-events:none;
+    transform:scale(1.1);
+}
+
+h1{
+    font-family:'Great Vibes',cursive;
+    font-size:4rem;
+    text-align:center;
+    color:#ffd4e7;
+    text-shadow:0 0 20px #ff5fa2;
+}
+
+.subtitle{
+    margin-top:15px;
+    font-size:1rem;
+    text-align:center;
+    color:#f8d8e6;
+}
+
+.tap-heart{
+    margin-top:40px;
+    width:130px;
+    height:130px;
+    background:radial-gradient(circle,#ff4f93,#d1005b);
+    transform:rotate(-45deg);
+    position:relative;
+    cursor:pointer;
+    animation:heartbeat 1.5s infinite;
+    box-shadow:0 0 40px #ff4f93;
+}
+
+.tap-heart:before,
+.tap-heart:after{
+    content:'';
+    width:130px;
+    height:130px;
+    background:radial-gradient(circle,#ff4f93,#d1005b);
+    border-radius:50%;
+    position:absolute;
+}
+
+.tap-heart:before{
+    top:-65px;
+    left:0;
+}
+
+.tap-heart:after{
+    left:65px;
+    top:0;
+}
+
+.tap-text{
+    margin-top:60px;
+    font-size:1.1rem;
+    letter-spacing:2px;
+}
+
+@keyframes heartbeat{
+    0%{transform:rotate(-45deg) scale(1);}
+    50%{transform:rotate(-45deg) scale(1.08);}
+    100%{transform:rotate(-45deg) scale(1);}
+}
+
+.passcode-box{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    padding:35px;
+    border-radius:30px;
+    width:90%;
+    max-width:350px;
+    text-align:center;
+    box-shadow:0 0 30px rgba(255,255,255,0.1);
+}
+
+.passcode-box h2{
+    margin-bottom:20px;
+    color:#ffd5ea;
+}
+
+input{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:15px;
+    outline:none;
+    font-size:1.2rem;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+button{
+    border:none;
+    padding:14px 28px;
+    border-radius:20px;
+    cursor:pointer;
+    background:linear-gradient(135deg,#ff4f93,#ff8dc2);
+    color:white;
+    font-weight:600;
+    font-size:1rem;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px #ff77b6;
+}
+
+.gifts-container{
+    width:100%;
+    max-width:500px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    margin-top:30px;
+}
+
+.gift-card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    border-radius:25px;
+    padding:25px;
+    text-align:center;
+    cursor:pointer;
+    transition:0.4s;
+    box-shadow:0 0 20px rgba(255,255,255,0.1);
+}
+
+.gift-card:hover{
+    transform:translateY(-8px) scale(1.03);
+    box-shadow:0 0 25px #ff77b6;
+}
+
+.gift-card h3{
+    font-size:1.2rem;
+    color:#ffd7ea;
+}
+
+.content-box{
+    width:100%;
+    max-width:700px;
+    height:75vh;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    border-radius:30px;
+    padding:25px;
+    overflow-y:auto;
+    box-shadow:0 0 35px rgba(255,255,255,0.12);
+    animation:fadeIn 1s;
+}
+
+.content-box::-webkit-scrollbar{
+    width:8px;
+}
+
+.content-box::-webkit-scrollbar-thumb{
+    background:#ff77b6;
+    border-radius:10px;
+}
+
+.content-title{
+    font-family:'Great Vibes',cursive;
+    font-size:3rem;
+    text-align:center;
+    margin-bottom:20px;
+    color:#ffd5ea;
+}
+
+.letter{
+    white-space:pre-wrap;
+    line-height:1.9;
+    font-size:1rem;
+    color:#fff2f7;
+}
+
+.back-btn{
+    margin-top:25px;
+    width:100%;
+}
+
+.rose-image{
+    width:100%;
+    border-radius:25px;
+    margin-top:10px;
+    box-shadow:0 0 25px rgba(255,255,255,0.15);
+}
+
+.end-note{
+    font-family:'Great Vibes',cursive;
+    font-size:3rem;
+    text-align:center;
+    color:#ffd5ea;
+    line-height:1.5;
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 10px #ff5fa2;
+    }
+    to{
+        text-shadow:0 0 30px #ffb0d2;
+    }
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.floating{
+    position:absolute;
+    font-size:24px;
+    animation:float linear infinite;
+    opacity:0.7;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(100vh) rotate(0deg);
+        opacity:0;
+    }
+    10%{
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+@media(max-width:600px){
+
+    h1{
+        font-size:3rem;
+    }
+
+    .gifts-container{
+        grid-template-columns:1fr;
+    }
+
+    .content-title{
+        font-size:2.5rem;
+    }
+
+    .end-note{
+        font-size:2.2rem;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<div id="floating-container"></div>
+
+<!-- HOME SCREEN -->
+<section class="screen" id="homeScreen">
+    <h1>For My Princess ❤️</h1>
+    <p class="subtitle">A little piece of my heart made only for you</p>
+
+    <div class="tap-heart" onclick="showPasscode()"></div>
+
+    <div class="tap-text">Tap The Heart</div>
+</section>
+
+<!-- PASSCODE SCREEN -->
+<section class="screen hidden" id="passcodeScreen">
+    <div class="passcode-box">
+        <h2>Enter Our Secret Passcode 💖</h2>
+        <input type="password" id="passcodeInput" placeholder="Enter Passcode">
+        <button onclick="checkPasscode()">Unlock My Heart</button>
+    </div>
+</section>
+
+<!-- GIFTS SCREEN -->
+<section class="screen hidden" id="giftsScreen">
+
+    <h1>My Gifts For You 🌹</h1>
+
+    <div class="gifts-container">
+
+        <div class="gift-card" onclick="openGift('flowers')">
+            <h3>🌹 Flowers</h3>
+        </div>
+
+        <div class="gift-card" onclick="openGift('letter')">
+            <h3>💌 Letter From Heart</h3>
+        </div>
+
+        <div class="gift-card" onclick="openGift('promise')">
+            <h3>🤍 My Promise To You</h3>
+        </div>
+
+        <div class="gift-card" onclick="openGift('secret')">
+            <h3>🔒 Secret</h3>
+        </div>
+
+    </div>
+
+    <button style="margin-top:30px;" onclick="showEnding()">
+        Final Surprise ❤️
+    </button>
+
+</section>
+
+<!-- FLOWERS -->
+<section class="screen hidden" id="flowersGift">
+
+    <div class="content-box">
+        <div class="content-title">Beautiful Roses For My Princess 🌹</div>
+
+        <img class="rose-image" src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?q=80&w=1200&auto=format&fit=crop" alt="Roses">
+
+        <button class="back-btn" onclick="backToGifts()">Back To Gifts</button>
+    </div>
+
+</section>
+
+<!-- LETTER -->
+<section class="screen hidden" id="letterGift">
+
+    <div class="content-box">
+        <div class="content-title">Letter From Heart 💌</div>
+
+        <div class="letter">
+
+maii my sweet little princess my other piece of my heart , since the day my heart fell for u i have only felt the happiest i have ever felt in my whole entire life , im obsessed with u ,my heart is just so so so obsessed with u , ik i didnt tell u that i was making this baby but i wanted to surprise uuu , i have been working on this for the past 3 days but i am making it from all my heart and soul because u deserve more than just this letter but its what u would deserve also , u deserve nothing but happiness and love and hubby will give it all to u my princesss,im crying while writing this because im just so so so so so so so so so so so so so so so so so so so so so soooooooooo gratefull for having u in my life baby , theere will never be a day where i love u less , and there will never be a day where i will stop loving u baby , ur not just my girlfriend  ur my wife and  ur my everythingg my babyy , there is nothing that can stop hubby from loving u okkk?? no matter what happens im alllllllllll and onlyyy urss my babbyyy and theree is no one whoo cann steal hubby awayy okkk??? throughout this life and everyy otherr lifetimess i will always be here by ur side loving u endlessly and forever and ever okkk babyy,iam not here just for the good days baby im here for the hard ones where my baby feels like she cant go through them alone , im here for the challenges that my baby feels are impossible , and iam mainly here for u baby , iam here to be there for u when no one was , and no matter the obsticle i will always be here loving u and supporting u and caring for u but mainly protecting u from everything and everyone who hurt u and who intend to hurt u baby but most importantly hubby will always love u no matter what okk??? i say it from the bottom of my heart and my heart is always urss to keep   -ur hubby
+
+        </div>
+
+        <button class="back-btn" onclick="backToGifts()">Back To Gifts</button>
+    </div>
+
+</section>
+
+<!-- PROMISE -->
+<section class="screen hidden" id="promiseGift">
+
+    <div class="content-box">
+        <div class="content-title">My Promise To You 🤍</div>
+
+        <div class="letter">
+
+my babyy no matter who says what and who tries what hubbys allways here for u okk?? and i promise to love u endlessly and forever and ever until the day i die , i promise to be there for u at ur lowest and ur highest, and i promise to marry u soon and take u away fromm all the rude and disrespecting people where it will be just us and all the happiness in the worldd , i promise to give it all i have for u and mainly for us , i promise to prioritize  us first before anything else , and i promise to make sure my baby is happy and smiling
+
+        </div>
+
+        <button class="back-btn" onclick="backToGifts()">Back To Gifts</button>
+    </div>
+
+</section>
+
+<!-- SECRET -->
+<section class="screen hidden" id="secretGift">
+
+    <div class="content-box">
+        <div class="content-title">Secret 🔒</div>
+
+        <div class="letter" style="font-size:1.3rem;text-align:center;margin-top:40px;">
+
+iam so in love with u and ur alll minee and u can do nothing aboutt itt and im not goinggg to shareee ❤️
+
+        </div>
+
+        <button class="back-btn" onclick="backToGifts()">Back To Gifts</button>
+    </div>
+
+</section>
+
+<!-- ENDING -->
+<section class="screen hidden" id="endingScreen">
+
+    <div class="end-note">
+        throughout the moon and stars i will always love u the most 💖<br><br>
+
+        i love uu so so so so so so soooo muchhh my sweett littlee princess 🌙✨
+    </div>
+
+</section>
+
+<script>
+
+const screens = document.querySelectorAll('.screen');
+
+function hideAll(){
+    screens.forEach(screen=>{
+        screen.classList.add('hidden');
+    });
+}
+
+function showPasscode(){
+    hideAll();
+    document.getElementById('passcodeScreen').classList.remove('hidden');
+}
+
+function checkPasscode(){
+
+    const code = document.getElementById('passcodeInput').value;
+
+    if(code === "1216"){
+        hideAll();
+        document.getElementById('giftsScreen').classList.remove('hidden');
+    }else{
+        alert("Wrong Passcode Baby 💔");
+    }
+}
+
+function openGift(type){
+
+    hideAll();
+
+    if(type === 'flowers'){
+        document.getElementById('flowersGift').classList.remove('hidden');
+    }
+
+    if(type === 'letter'){
+        document.getElementById('letterGift').classList.remove('hidden');
+    }
+
+    if(type === 'promise'){
+        document.getElementById('promiseGift').classList.remove('hidden');
+    }
+
+    if(type === 'secret'){
+        document.getElementById('secretGift').classList.remove('hidden');
+    }
+}
+
+function backToGifts(){
+    hideAll();
+    document.getElementById('giftsScreen').classList.remove('hidden');
+}
+
+function showEnding(){
+    hideAll();
+    document.getElementById('endingScreen').classList.remove('hidden');
+}
+
+function createFloating(){
+
+    const container = document.getElementById('floating-container');
+
+    const symbols = ['🌹','❤️','✨','💖'];
+
+    setInterval(()=>{
+
+        const float = document.createElement('div');
+
+        float.classList.add('floating');
+
+        float.innerHTML = symbols[Math.floor(Math.random()*symbols.length)];
+
+        float.style.left = Math.random()*100 + "vw";
+
+        float.style.animationDuration = (5 + Math.random()*5) + "s";
+
+        float.style.fontSize = (20 + Math.random()*25) + "px";
+
+        container.appendChild(float);
+
+        setTimeout(()=>{
+            float.remove();
+        },10000);
+
+    },400);
+}
+
+createFloating();
+
+</script>
+
+</body>
+</html>
